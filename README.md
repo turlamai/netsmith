@@ -74,6 +74,7 @@ so (`logRecorded: false`); nothing is implied about a quiet run.
 
 ## Documentation
 
+- User documentation (install, first scenario, tools, CLI, permissions, troubleshooting): [netsmith.jrtx.site/docs](https://netsmith.jrtx.site/docs/)
 - Product decisions (scope, platforms, phases): [docs/PRODUCT.md](docs/PRODUCT.md)
 - Design contract and prototype: [design/DESIGN.md](design/DESIGN.md)
 - Agent contract: [AGENTS.md](AGENTS.md)
